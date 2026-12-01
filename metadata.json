@@ -1,0 +1,8 @@
+{
+  "name": "وجيه ستور - وجيه لخدمات المحمول | Wageeh Mobile Store",
+  "description": "متجر وجيه ستور لخدمات الهاتف المحمول - أحدث الهواتف الذكية الجديدة وكسر الزيرو والإكسسوارات الأصلية والصيانة بالأسعار الحقيقية في مصر مع مساعد ذكاء اصطناعي متكامل.",
+  "requestFramePermissions": ["camera", "microphone", "notifications"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
